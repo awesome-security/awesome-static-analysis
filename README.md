@@ -267,6 +267,7 @@ report. The higher the score, the more pain the code is in.
 
 * [Undebt](https://github.com/Yelp/undebt) [OSS] - Language-independent tool for massive, automatic, programmable refactoring based on simple pattern definitions
 * [codeburner](https://github.com/groupon/codeburner) [OSS] - Provides a unified interface to sort and act on the issues it finds
+* [Code Hunter](https://www.arvantacyber.com/code-hunter/) [PROPRIETARY] - AI code security audit platform for multi-model review, source-to-sink evidence chains, auditor-grade reports, and ASPM release governance.
 * [Coverity Save](http://www.coverity.com/products/coverity-save/) [PROPRIETARY] - Static analysis for  C/C++, Java and C#
 * [imhotep](https://github.com/justinabrahms/imhotep) [OSS] - Comment on commits coming into your repository and check for syntactic errors and general lint warnings.
 * [Infer](https://github.com/facebook/infer) [OSS] -  A static analyzer for Java, C and Objective-C
